@@ -1,6 +1,7 @@
 This page provides information on how to build _**ffmpeg**_ for the Android platform using MobileFFmpeg.
 
-| :memo: | Note: MobileFFmpeg has been deprecated. FFmpegKit should be used instead; however, there are currently problems building the tools. |
+| :memo: Note: MobileFFmpeg has been deprecated. FFmpegKit should be used instead; however, there are currently problems building the tools. |
+|-------------------------------------------------------------------------------------------------------------------------------------------|
 
 # Table of Contents
 
