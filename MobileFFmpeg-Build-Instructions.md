@@ -12,9 +12,7 @@ This page provides information on how to build _**ffmpeg**_ for the Android plat
   <tbody>
     <tr>
       <td>
-        <ul>
-          <li>MobileFFmpeg has been deprecated. FFmpegKit should be used instead; however, <br> there are currently problems building the tools.</li>
-        </ul>
+        MobileFFmpeg has been deprecated. FFmpegKit should be used instead; however, <br> there are currently problems building the tools.
       </td>
     </tr>
   </tbody>
