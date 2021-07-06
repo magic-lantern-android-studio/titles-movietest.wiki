@@ -1,4 +1,4 @@
-This page provides information on how to build _**ffmpeg**_ for the Android platform using FFmpegKit.
+This page provides information on how to build _**ffmpeg**_ for the Android platform using **FFmpegKit**.
 
 # Table of Contents
 
@@ -12,6 +12,7 @@ This page provides information on how to build _**ffmpeg**_ for the Android plat
 
 * **FFmpegKit**: https://tanersener.github.io/ffmpeg-kit/
 * **ffmpeg-kit** Github: https://github.com/tanersener/ffmpeg-kit
+* Latest prebuilt release: https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4
 
 # Build Instructions
 
