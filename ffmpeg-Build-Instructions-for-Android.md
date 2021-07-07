@@ -12,7 +12,7 @@ This page provides information on how to build _**ffmpeg**_ for the Android plat
   <tbody>
     <tr>
       <td>
-        ffmpeg-kit depends on NDK version 22.x or greater. See this issue, https://github.com/tanersener/ffmpeg-kit/issues/57, for details.
+        <i>ffmpeg-kit depends on NDK version 22.x or greater. See this issue, https://github.com/tanersener/ffmpeg-kit/issues/57, for details.</i>
       </td>
     </tr>
   </tbody>
