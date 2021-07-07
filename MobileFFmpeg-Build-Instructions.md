@@ -1,4 +1,4 @@
-This page provides information on how to build _**ffmpeg**_ for the Android platform using MobileFFmpeg.
+This page provides information on how to build _**ffmpeg**_ for the Android platform using **MobileFFmpeg**.
 
 <table>
   <thead>
