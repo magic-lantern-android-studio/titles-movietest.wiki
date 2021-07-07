@@ -12,7 +12,7 @@ This page provides information on how to build _**ffmpeg**_ for the Android plat
   <tbody>
     <tr>
       <td>
-        ffmpeg-kit depends on NDK version 22.x or greater. See this [issue](https://github.com/tanersener/ffmpeg-kit/issues/57) for details.
+        ffmpeg-kit depends on NDK version 22.x or greater. See this issue, https://github.com/tanersener/ffmpeg-kit/issues/57, for details.
       </td>
     </tr>
   </tbody>
@@ -53,7 +53,7 @@ To build the source, use the android.sh script:
 
 ~~~~
 export ANDROID_SDK_ROOT=/home/msm/Projects/Android/SDK
-export ANDROID_NDK_ROOT=/home/msm/Projects/Android/SDK/ndk/21.1.6352462
+export ANDROID_NDK_ROOT=/home/msm/Projects/Android/SDK/ndk/22.1.7171670
 
 ./android.sh --enable-libxml2
 ~~~~
