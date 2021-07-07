@@ -12,7 +12,7 @@ This page provides information on how to build _**ffmpeg**_ for the Android plat
   <tbody>
     <tr>
       <td>
-        Currently, only the x86-64 architecture appears to be building successfully. The remaining architectures fail with the following error:<br>
+        Currently, only the x86-64 architecture appears to be building successfully. The remaining architectures fail with the following error:<br><br>
         <i>jni/../ffmpeg-kit-android-lib/src/main/cpp/fftools_ffmpeg.c:507:32: error: suggest braces around initialization of subobject [-Werror,-Wmissing-braces]</i>
       </td>
     </tr>
