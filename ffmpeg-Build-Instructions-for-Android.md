@@ -25,12 +25,15 @@ This page provides information on how to build _**ffmpeg**_ for the Android plat
 * [Build Instructions](#build-instructions)
   * [Download Source](#download-source)
   * [Build Source](#build-source)
+* [Hints](#hints)
+  * [Disable Targets](#disable-targets)
 * [Troubleshooting](#troubleshooting)
 
 # Resources
 
 * **FFmpegKit**: https://tanersener.github.io/ffmpeg-kit/
 * **ffmpeg-kit** Github: https://github.com/tanersener/ffmpeg-kit
+* **ffmpeg-kit-test** Github: https://github.com/tanersener/ffmpeg-kit-test
 * Latest prebuilt release: https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4
 
 # Build Instructions
@@ -64,12 +67,16 @@ The output will be staged in the “_prebuilt_” directory, under the respectiv
 * prebuilt/android-x86 
 * prebuilt/android-x86_64
 
-# Troubleshooting
+# Hints
 
-The _build.log_ file will contain a detailed list of messages to help diagnose the build. 
+## Disable Targets
 
 You can disable targets from the command-line. For example, to disable the arm-v7a target use:
 
 ~~~~
 ./android.sh --disable-arm-v7a --enable-libxml2
 ~~~~
+
+# Troubleshooting
+
+The _build.log_ file will contain a detailed list of messages to help diagnose the build. 
