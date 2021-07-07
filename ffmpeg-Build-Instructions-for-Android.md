@@ -1,7 +1,23 @@
 This page provides information on how to build _**ffmpeg**_ for the Android platform using **FFmpegKit**.
 
-jni/../ffmpeg-kit-android-lib/src/main/cpp/fftools_ffmpeg.c:507:32: error: suggest braces around initialization of subobject [-Werror,-Wmissing-braces]
+<table>
+  <thead>
+    <tr>
+      <td align="left">
+        :information_source: Information
+      </td>
+    </tr>
+  </thead>
 
+  <tbody>
+    <tr>
+      <td>
+        Currently, only the x86-64 architecture appears to be building successfully. The remaining architectures fail with the following error:<br>
+        <i>jni/../ffmpeg-kit-android-lib/src/main/cpp/fftools_ffmpeg.c:507:32: error: suggest braces around initialization of subobject [-Werror,-Wmissing-braces]</i>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 # Table of Contents
 
