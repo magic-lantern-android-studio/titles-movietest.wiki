@@ -28,7 +28,8 @@ This page provides information on how to build _**ffmpeg**_ for the Android plat
 
 # Resources
 
-* **mobile-ffmpeg** Github: https://github.com/tanersener/mobile-ffmpeg
+* **mobile-ffmpeg Github**: https://github.com/tanersener/mobile-ffmpeg
+* **mobile-ffmpeg Example**: https://www.geeksforgeeks.org/how-to-use-ffmpeg-in-android-with-example/
 
 # Build Instructions
 
